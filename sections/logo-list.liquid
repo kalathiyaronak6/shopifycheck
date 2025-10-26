@@ -1,4 +1,4 @@
-<div id="section-id-{{ section.id }}" class="custom-logo-list-spacing">
+<div id="section-id-{{ section.id }}" class="{% if section.settings.color_scheme != 'default' %}use-color-scheme use-color-scheme--{{ section.settings.color_scheme }} fully-padded-row--medium{% else %}fully-spaced-row--medium{% endif %}">
   {%- style -%}
     #section-id-{{ section.id }} .logo-list__logo-image {
       opacity: {{ section.settings.image_opacity }}%;
@@ -157,6 +157,7 @@
   "presets": [
     {
       "name": "Logo list",
+      "category": "Feature",
       "settings": {
       }
     }
